@@ -1,7 +1,7 @@
 export async function getLatestCommitHash(): Promise<string | null> {
   try {
     const response = await fetch(
-      "https://api.github.com/repos/PoyoPoak/Personal-Site/commits/main",
+      "https://api.github.com/repos/PoyoPoak/PersonalSite/commits/main",
       {
         next: { revalidate: 3600 }, // Cache for 1 hour
       }

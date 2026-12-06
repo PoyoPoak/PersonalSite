@@ -46,7 +46,7 @@
     "date": "November 2026",
     "featuredpos": "",
     "tags": ["Python", "PySide6", "ExifTool", "PyInstaller", "GitHub Actions"],
-    "githubUrl": "https://github.com/PoyoPoak/camera-odometer-calculator",
+    "githubUrl": "https://github.com/PoyoPoak/CameraOdometer",
     "liveDemoUrl": "https://github.com/user-attachments/assets/63703770-d5df-4ba7-a436-2fe300ed12ae"
   },
   {
@@ -56,7 +56,7 @@
     "date": "March 2026",
     "featuredpos": "",
     "tags": ["Python", "TypeScript", "FastAPI", "PostgreSQL", "scikit-learn", "React", "Docker"],
-    "githubUrl": "https://github.com/PoyoPoak/MS-PM-POC",
+    "githubUrl": "https://github.com/PoyoPoak/ms-pm-poc",
     "liveDemoUrl": ""
   },
     {
@@ -66,7 +66,7 @@
     "date": "February 2026",
     "featuredpos": "",
     "tags": ["TypeScript", "React", "Next.js", "Tailwind CSS", "Github Pages", "Figma"],
-    "githubUrl": "https://github.com/poyopoak/Personal-Site",
+    "githubUrl": "https://github.com/PoyoPoak/PersonalSite",
     "liveDemoUrl": "https://peterluey.com"
   },
   {
@@ -96,7 +96,7 @@
     "date": "September 2025",
     "featuredpos": "",
     "tags": ["Python", "TypeScript", "Flask", "React", "Railway"],
-    "githubUrl": "https://github.com/poyopoak/Pokemon-Name-Game",
+    "githubUrl": "https://github.com/PoyoPoak/pokemon-name-game",
     "liveDemoUrl": "https://pokemon-name-game-production.up.railway.app/"
   },
   {
@@ -106,7 +106,7 @@
     "date": "July 2023",
     "featuredpos": "",
     "tags": ["Python", "JavaScript", "Node.js", "Google Cloud", "Discord API", "OpenAI API"],
-    "githubUrl": "https://github.com/poyopoak/discord-ash",
+    "githubUrl": "https://github.com/PoyoPoak/discord-ash",
     "liveDemoUrl": ""
   },
   {
@@ -116,7 +116,7 @@
     "date": "March 2025",
     "featuredpos": "",
     "tags": ["Python", "C#", "MySQL", "Redis", "word2vec", "OpenAI API", "Docker"],
-    "githubUrl": "https://github.com/poyopoak/DocChatPOC",
+    "githubUrl": "https://github.com/PoyoPoak/docchat-poc",
     "liveDemoUrl": ""
   },
   {
@@ -126,7 +126,7 @@
     "date": "June 2024",
     "featuredpos": "",
     "tags": ["Python", "numpy", "Pandas", "Matplotlib"],
-    "githubUrl": "https://github.com/poyopoak/Reinforcement-Learning-Warehouse-Bot",
+    "githubUrl": "https://github.com/PoyoPoak/reinforcement-learning-warehouse-bot",
     "liveDemoUrl": ""
   }
 ]
