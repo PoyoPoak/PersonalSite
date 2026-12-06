@@ -13,9 +13,29 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteTitle = "Peter Luey";
+const siteDescription = "Peter Luey's software engineering website and portfolio.";
+// Link-preview thumbnail: 1200x1200 copy of the hero image (public/images/vibing.jpg).
+const ogImage = { url: "/images/og-image.jpg", width: 1200, height: 1200, alt: "Peter Luey" };
+
 export const metadata: Metadata = {
-  title: "Peter Luey",
-  description: "Peter Luey's software engineering website and portfolio.",
+  metadataBase: new URL("https://peterluey.com"),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: siteTitle,
+    title: siteTitle,
+    description: siteDescription,
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+    images: [ogImage.url],
+  },
   manifest: "/site.webmanifest",
   icons: {
     icon: [
