@@ -36,8 +36,10 @@ export function ProjectCard({
     window.open(url, "_blank", "noopener,noreferrer");
   };
 
+  const titleUrl = liveDemoUrl || githubUrl;
+
   return (
-    <div className="flex flex-col items-start overflow-hidden rounded-md border border-solid border-neutral-border bg-neutral-50 shadow-sm hover:border-brand-primary transition-colors cursor-pointer">
+    <div className="flex flex-col items-start overflow-hidden rounded-md border border-solid border-neutral-border bg-neutral-50 shadow-sm hover:border-brand-primary transition-colors">
       <img className="h-40 w-full flex-none object-cover" src={imageSrc} alt={title} />
       <div className="flex w-full flex-col items-start gap-3 px-6 py-6">
         <div className="flex w-full items-center gap-2">
@@ -47,7 +49,18 @@ export function ProjectCard({
               titleClassName
             )}
           >
-            {title}
+            {titleUrl ? (
+              <a
+                className="hover:text-brand-primary hover:underline transition-colors"
+                href={titleUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {title}
+              </a>
+            ) : (
+              title
+            )}
           </span>
           {isFeatured ? (
             <FeatherStar className="flex-none text-body font-body text-brand-primary" />

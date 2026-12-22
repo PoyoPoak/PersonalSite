@@ -552,7 +552,6 @@ function FullStackPortfolio() {
                 imageSrc={project.imageSrc}
                 title={project.title}
                 isFeatured={isFeatured}
-                titleClassName="hover:text-brand-primary transition-colors"
                 description={project.description}
                 descriptionClassName="whitespace-normal"
                 date={project.date}
